@@ -28,7 +28,7 @@ export default function InfoBox({info}){
                     <p className='box'> Humidity : <span style={{color: "black"}}>{info.humidity}%</span></p>
                     <p className='box'>Pressure : <span style={{color: "black"}}>{info.pressure}</span></p>
                     <p className='box'>feels_like: <span style={{color: "black"}}>{info.feelsLike}&deg;C</span></p>
-                    <p className='box'>Weather can be described as &nbsp; <i style={{color: "black"}}>"{info.weatherDesc}"</i > &nbsp; today</p>
+                    <p className='box'>Weather can be described as &nbsp;<span style={{color: "black"}}>"{info.weatherDesc}"</span >&nbsp; today</p>
                     </div>
                     </Typography>
                 </CardContent>
