@@ -1,0 +1,46 @@
+.infoCont{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.humid{
+    display: flex;
+    border: 2px solid rgb(150, 178, 214);
+    box-shadow:  0px 0px 30px rgb(178, 251, 255);
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+}
+
+.humid  p{
+    margin: 0 0.5rem 0rem 0;
+    text-align: center;
+    font-weight: 700;
+    padding: 0.5rem;
+}
+
+.max{
+   color: rgb(215, 25, 25);
+}
+.min{
+    color:rgb(35, 114, 217)
+}
+.norm{
+    color: rgb(102, 84, 10);
+}
+
+.box{
+    background-color: #ffffff;
+    margin: 0.5rem;
+    border-radius: 2rem;
+    display: inline-flex;
+    padding: 0.5rem;
+    font-weight: 700;
+    border: 2px solid wheat;
+    font-size: 0.9em;
+}
+
+.card{
+    background-color: aliceblue;
+}  
